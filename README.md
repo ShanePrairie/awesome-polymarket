@@ -133,7 +133,8 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [PolyMind](https://polyminds.netlify.app/) - Alert platform with 12 signal types (whale bets, volume spikes, coordinated wallets, reversals, late money) and multi-model AI analysis.
 - [Airavat](https://airavat.xyz/) - Trading analytics with on-chain trader scoring, real-time trade filters, and paper or live auto-trade execution.
 - [Dune Analytics](https://dune.com/browse/dashboards?q=polymarket) - Community dashboards for volume, open interest, and user analytics.
-- [ClearMarket](https://github.com/JDSource/clearmarket) - Intelligence layer adding parsed resolution logic, catalyst calendars, and cross-platform mapping to raw Polymarket and Kalshi data.
+- [ClearMarket](https://github.com/JDSource/clearmarket) - Intelligence layer adding parsed resolution logic, catalyst calendars, and cross-platf
+- rm mapping to raw Polymarket and Kalshi data.
 - [Kahyna](https://kahyna.com/) - Prediction-market terminal: markets from Polymarket, Kalshi, Manifold, PredictIt and Limitless in one book, matched by outcome, with the cost of a $100 order where it reads the order book, its own probability estimates, and Polymarket wallet records judged against the odds they paid, under a short label, never a full address. Free to read within a daily lookup limit (5 a day without an account, 15 with one); Pro is paid, unlimited and adds alerts.
 - [Glypse](https://glypse.ai/) - Market screener and event research for prediction markets, with briefings, social sentiment analysis, and a custom-pair arbitrage scanner. Free to use without an account.
 - [Perfect Clock](https://perfectclock.cc/polymarket) - Timeline calendars that show Polymarket markets next to the events they resolve on (F1 sessions, NBA and NHL games, Fed and CPI decisions, daily BTC/ETH prices, rocket launches), in the viewer's time zone.
